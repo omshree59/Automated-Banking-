@@ -93,20 +93,10 @@ Contributions are welcome! Please fork the repo, create a feature branch, and su
 
 ---
 
-## 📄 License
-This project is licensed under the **MIT License** – see the `LICENSE` file for details.
-
----
-
 ## 🎨 Design Credits
 - UI inspired by modern fintech dashboards (glass‑morphism, vibrant gradients)
 - Icons from **lucide‑react**
 - Fonts: **Inter** (via Google Fonts)
-
----
-
-## 🙏 Acknowledgements
-Special thanks to the DeepMind Antigravity team for the AI‑driven insights engine and to the open‑source community for the amazing libraries that make this project possible.
 
 ---
 
